@@ -1,4 +1,4 @@
-# Plugin commands
+# Plugin commands and Permissions
 
 * /ss (player) - Make an hack control to a player.
 * /ssfinish (player) - Finish an hack control to a specific player.
