@@ -7,4 +7,4 @@
 
 
 ## Bukkit
-* [PlaceholderAPI]()
+* [PlaceholderAPI](https://github.com/frafol/CleanScreenShare/wiki/Supported-placeholders)
