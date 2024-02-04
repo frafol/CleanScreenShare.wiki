@@ -1,6 +1,6 @@
 # Setup
 
-The plugin needs a proxy (**bungeecord or velocity**) to work. If you only put the plugin on spigot it will do little or nothing. **The plugin on spigot only has the function of deactivating events and teleporting users** (e.g. not allowing walking, interacting, etc.) and solves a known problem with **Velocity concerning chat 1.19+**. **Follow these simple steps:**
+The plugin needs a proxy (**bungeecord or velocity**) to work. If you only put the plugin only on spigot it will do little or nothing. **The plugin on spigot only has the function of deactivating events and teleporting users** (e.g. not allowing walking, interacting, etc.) and solves a known problem with **Velocity concerning chat 1.19+**. **Follow these simple steps:**
 
 ****
 
