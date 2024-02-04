@@ -6,4 +6,4 @@ The plugin needs a proxy (**bungeecord or velocity**) to work. If you only put t
 
 1. Install the plugin on a proxy.
 2. Configure the correct servers in config.yml.
-3. Install the plugin on the server where you will perform the hack checks and set up it in settings.yml.
+3. Install the plugin on the servers where you will perform the hack checks and set up it in settings.yml.
