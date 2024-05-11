@@ -10,6 +10,7 @@
 * /ssdebug - Shows some informations about the plugin.
 
 **Commands are in the aliases.yml (you can customize them).**
+
 **Permissions are in the config.yml (you can customize them).**
 
 ## Bukkit Commands
