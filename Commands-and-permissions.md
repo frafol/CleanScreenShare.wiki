@@ -1,10 +1,11 @@
 # Plugin commands and Permissions
 
 ## Proxy Commands
+* /sshelp - Shows the plugin's usage.
 * /ss (player) - Make an hack control to a player.
 * /ssfinish (player) - Finish an hack control to a specific player.
 * /ssinfo (player) - Shows player analytics (It will reset every reboot if you don't use MySQL).
-* /sspect (server) - Spectate current controls in the selected control server.
+* /sspect (server/finish) - Spectate current controls in the selected control server.
 * /ssreload - Reloads the plugin (also reloads the bukkit side obly if you are in the control server).
 * /ssdebug - Shows some informations about the plugin.
 
